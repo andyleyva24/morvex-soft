@@ -1,0 +1,110 @@
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: var(--color-primary);
+  color: var(--color-secondary);
+}
+
+.navbar {
+  width: min(100% - 48px, var(--container-width));
+  min-height: var(--navbar-height);
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+}
+
+.brandName {
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+.brandSoft {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  border-left: 1px solid rgba(255,255,255,.5);
+  padding-left: 9px;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+}
+
+.link {
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255,255,255,.85);
+  transition: color .2s ease;
+}
+
+.link:hover {
+  color: white;
+}
+
+.contactButton {
+  background: white;
+  color: var(--color-primary);
+  padding: 12px 20px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 600;
+  transition: transform .2s ease;
+}
+
+.contactButton:hover {
+  transform: translateY(-2px);
+}
+
+.menuButton {
+  display: none;
+  background: transparent;
+  border: 0;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    width: calc(100% - 36px);
+  }
+
+  .menuButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .links {
+    display: none;
+    position: absolute;
+    top: var(--navbar-height);
+    left: 0;
+    right: 0;
+    padding: 24px;
+    background: var(--color-primary);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+  }
+
+  .links.open {
+    display: flex;
+  }
+
+  .contactButton {
+    text-align: center;
+  }
+}
