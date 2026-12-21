@@ -1,6 +1,7 @@
 
 import { ArrowRight, CheckCircle2 } from 'lucide-react';
 import styles from './Hero.module.css';
+import logoAlt from './../../assets/brand/morvex_alt.png';
 
 export const Hero = () => {
   return (
@@ -42,7 +43,9 @@ export const Hero = () => {
 
         <div className={styles.visual}>
           <div className={styles.visualCard}>
-            <div className={styles.visualIcon}>M</div>
+            <div className={styles.visualIcon}>
+                <img src={logoAlt} />
+            </div>
 
             <span className={styles.visualLabel}>
               MORVEX SOFT

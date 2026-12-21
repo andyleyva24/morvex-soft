@@ -2,12 +2,14 @@
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import styles from './Navbar.module.css';
+import banner from '../../assets/brand/morvex_alt_banner.png'
+
 
 const links = [
-  { label: 'Inicio', href: '#inicio' },
+  { label: 'Inicio', href: '/' },
   { label: 'Nosotros', href: '#nosotros' },
   { label: 'Soluciones', href: '#soluciones' },
-  { label: 'Contacto', href: '#contacto' },
+  { label: 'Contacto', href: '/Contacto' },
 ];
 
 export const Navbar = () => {
@@ -17,8 +19,7 @@ export const Navbar = () => {
     <header className={styles.header}>
       <nav className={styles.navbar}>
         <a href="#inicio" className={styles.brand}>
-          <span className={styles.brandName}>MORVEX</span>
-          <span className={styles.brandSoft}>SOFT</span>
+          <img src={banner} style={{width: 145, height: 75}} />
         </a>
 
         <div className={`${styles.links} ${menuOpen ? styles.open : ''}`}>
