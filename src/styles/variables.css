@@ -1,0 +1,26 @@
+
+:root {
+  /* Brand */
+  --color-primary: #800040;
+  --color-primary-dark: #600030;
+  --color-secondary: #FFFFFF;
+
+  /* Neutral */
+  --color-text: #202124;
+  --color-text-muted: #6B7280;
+  --color-background: #FFFFFF;
+  --color-surface: #F5F5F7;
+  --color-border: #E5E7EB;
+
+  /* Typography */
+  --font-primary: 'Sora', sans-serif;
+
+  /* Layout */
+  --container-width: 1200px;
+  --navbar-height: 76px;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+}
