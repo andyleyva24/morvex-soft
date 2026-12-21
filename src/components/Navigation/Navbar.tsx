@@ -7,8 +7,8 @@ import banner from '../../assets/brand/morvex_alt_banner.png'
 
 const links = [
   { label: 'Inicio', href: '/' },
-  { label: 'Nosotros', href: '#nosotros' },
-  { label: 'Soluciones', href: '#soluciones' },
+  { label: 'Nosotros', href: '/Nosotros' },
+  { label: 'Soluciones', href: '/Soluciones' },
   { label: 'Contacto', href: '/Contacto' },
 ];
 
