@@ -247,3 +247,12 @@
     height: 300px;
   }
 }
+
+/* Composición animada */
+.blob { position: absolute; width: 90%; aspect-ratio: 1; background: linear-gradient(135deg, #fbe9f1, #F1BBD3); border-radius: 42% 58% 60% 40% / 45% 45% 55% 55%; animation: morph 10s ease-in-out infinite alternate; }
+.main { position: relative; width: 100%; max-width: 480px; }
+.float { position: absolute; width: 44%; background: #fff; border-radius: var(--radius-lg); box-shadow: 0 20px 45px rgba(128,0,64,.18); animation: float 5s ease-in-out infinite; }
+.floatTop { top: -20px; right: 0; }
+.floatBottom { bottom: -20px; left: 0; animation-delay: -2.5s; }
+@keyframes float { 50% { transform: translateY(-16px) } }
+@keyframes morph { to { border-radius: 60% 40% 42% 58% / 55% 58% 42% 45%; transform: rotate(12deg) } }

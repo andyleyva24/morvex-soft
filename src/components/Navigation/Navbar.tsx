@@ -1,5 +1,6 @@
 
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import styles from './Navbar.module.css';
 import banner from '../../assets/brand/morvex_alt_banner.png'
@@ -18,29 +19,29 @@ export const Navbar = () => {
   return (
     <header className={styles.header}>
       <nav className={styles.navbar}>
-        <a href="#inicio" className={styles.brand}>
-          <img src={banner} style={{width: 145, height: 75}} />
-        </a>
+        <Link to="/" className={styles.brand}>
+          <img src={banner} alt="Morvex Soft" style={{width: 145, height: 75}} />
+        </Link>
 
         <div className={`${styles.links} ${menuOpen ? styles.open : ''}`}>
           {links.map((link) => (
-            <a
+            <Link
               key={link.href}
-              href={link.href}
+              to={link.href}
               onClick={() => setMenuOpen(false)}
               className={styles.link}
             >
               {link.label}
-            </a>
+            </Link>
           ))}
 
-          <a
-            href="#contacto"
+          <Link
+            to="/Contacto"
             className={styles.contactButton}
             onClick={() => setMenuOpen(false)}
           >
             Solicitar cotización
-          </a>
+          </Link>
         </div>
 
         <button

@@ -1,0 +1,9 @@
+.art { width: 100%; height: auto; display: block; }
+.paper { animation: print 3s ease-in-out infinite; }
+.blink { animation: blink 1.2s steps(2, start) infinite; }
+.bar { transform-box: fill-box; transform-origin: bottom; animation: grow 3s ease-in-out infinite; }
+.line { transform-box: fill-box; transform-origin: left; animation: type 4s ease-out infinite both; }
+@keyframes print { 0% { transform: translateY(-22px); opacity: 0 } 30%, 80% { transform: none; opacity: 1 } 100% { transform: translateY(14px); opacity: 0 } }
+@keyframes blink { to { opacity: .2 } }
+@keyframes grow { 0%, 100% { transform: scaleY(.55) } 50% { transform: scaleY(1) } }
+@keyframes type { 0% { transform: scaleX(0) } 30%, 90% { transform: scaleX(1) } 100% { transform: scaleX(1); opacity: 0 } }

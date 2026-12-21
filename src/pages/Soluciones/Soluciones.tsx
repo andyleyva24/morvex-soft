@@ -13,11 +13,13 @@ import {
   Building2
 } from 'lucide-react';
 
+import { CodeArt, LaptopArt, PrinterArt } from '../../components/Art/Art';
 import styles from './Soluciones.module.css';
 
 const services = [
   {
     id: 'impresion',
+    art: <PrinterArt />,
     number: '01',
     icon: <Printer size={30} />,
     category: 'IMPRESIÓN EMPRESARIAL',
@@ -34,6 +36,7 @@ const services = [
   },
   {
     id: 'computo',
+    art: <LaptopArt />,
     number: '02',
     icon: <Monitor size={30} />,
     category: 'EQUIPAMIENTO TECNOLÓGICO',
@@ -50,6 +53,7 @@ const services = [
   },
   {
     id: 'software',
+    art: <CodeArt />,
     number: '03',
     icon: <Code2 size={30} />,
     category: 'DESARROLLO DE SOFTWARE',
@@ -179,6 +183,8 @@ export const Soluciones = () => {
                 </div>
 
                 <div className={styles.serviceFeatures}>
+                  {service.art}
+
                   <h4>¿Qué ofrecemos?</h4>
 
                   <ul>

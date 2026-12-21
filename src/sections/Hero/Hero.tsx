@@ -1,7 +1,8 @@
 
 import { ArrowRight, CheckCircle2 } from 'lucide-react';
 import styles from './Hero.module.css';
-import logoAlt from './../../assets/brand/morvex_alt.png';
+import { Link } from 'react-router-dom';
+import { CodeArt, LaptopArt, PrinterArt } from '../../components/Art/Art';
 
 export const Hero = () => {
   return (
@@ -25,14 +26,14 @@ export const Hero = () => {
           </p>
 
           <div className={styles.actions}>
-            <a href="#soluciones" className={styles.primaryButton}>
+            <Link to="/soluciones" className={styles.primaryButton}>
               Conoce nuestras soluciones
               <ArrowRight size={18} />
-            </a>
+            </Link>
 
-            <a href="#contacto" className={styles.secondaryButton}>
+            <Link to="/contacto" className={styles.secondaryButton}>
               Hablemos de tu proyecto
-            </a>
+            </Link>
           </div>
 
           <div className={styles.trust}>
@@ -42,34 +43,10 @@ export const Hero = () => {
         </div>
 
         <div className={styles.visual}>
-          <div className={styles.visualCard}>
-            <div className={styles.visualIcon}>
-                <img src={logoAlt} />
-            </div>
-
-            <span className={styles.visualLabel}>
-              MORVEX SOFT
-            </span>
-
-            <h2>
-              Tecnología que
-              <span> transforma.</span>
-            </h2>
-
-            <div className={styles.visualLine} />
-
-            <p>
-              Infraestructura, equipos y software.
-              Todo en un mismo aliado tecnológico.
-            </p>
-
-            <div className={styles.visualFooter}>
-              <span>BUSINESS TECHNOLOGY</span>
-              <span>01 / 03</span>
-            </div>
-          </div>
-
-          <div className={styles.decorativeCircle} />
+          <div className={styles.blob} />
+          <div className={styles.main}><LaptopArt /></div>
+          <div className={`${styles.float} ${styles.floatTop}`}><PrinterArt /></div>
+          <div className={`${styles.float} ${styles.floatBottom}`}><CodeArt /></div>
         </div>
 
       </div>
