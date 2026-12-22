@@ -1,5 +1,6 @@
 import { Outlet } from 'react-router-dom';
 import { useReveal } from './useReveal';
+import { Footer } from '../../components/Footer';
 import { Navbar } from '../../components/Navigation';
 
 export const MainLayout = () => {
@@ -13,7 +14,7 @@ export const MainLayout = () => {
         <Outlet />
       </main>
 
-      {/* Aquí agregaremos nuestro Footer */}
+      <Footer />
     </>
   );
 };

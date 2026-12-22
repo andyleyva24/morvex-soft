@@ -41,3 +41,24 @@ export const CodeArt = () => (
     ))}
   </svg>
 );
+
+export const ShieldArt = () => (
+  <svg {...base} aria-label="Escudo de confianza">
+    <circle cx="160" cy="110" r="96" fill="#F1BBD3" opacity=".35" />
+    <circle className={s.ring} cx="160" cy="110" r="70" fill="none" stroke="#800040" strokeWidth="2" />
+    <path d="M160 36l66 24v52c0 40-28 66-66 80-38-14-66-40-66-80V60z" fill="#800040" />
+    <path className={s.check} d="M128 112l24 24 42-48" fill="none" stroke="#fff" strokeWidth="12" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+);
+
+export const MailArt = () => (
+  <svg {...base} aria-label="Mensaje enviado">
+    <circle cx="160" cy="110" r="96" fill="#F1BBD3" opacity=".35" />
+    <g className={s.fly}>
+      <rect x="82" y="70" width="156" height="104" rx="10" fill="#800040" />
+      <path d="M82 80l78 55 78-55" fill="none" stroke="#F1BBD3" strokeWidth="6" strokeLinejoin="round" />
+    </g>
+    <circle className={s.blink} cx="244" cy="62" r="9" fill="#7CFFB2" />
+    <path d="M40 96h28M30 118h40M44 140h24" stroke="#800040" strokeWidth="5" strokeLinecap="round" opacity=".35" />
+  </svg>
+);

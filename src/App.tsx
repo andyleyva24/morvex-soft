@@ -4,6 +4,7 @@ import './styles/global.css'
 import { MainLayout } from './layouts/MainLayout'
 import { Contact } from './pages/Contacto'
 import { Nosotros } from './pages/Nosotros'
+import { Privacidad } from './pages/Privacidad'
 import { Soluciones } from './pages/Soluciones'
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
           <Route path='/Contacto' element={<Contact />} />
           <Route path='/Nosotros' element={<Nosotros />} />
           <Route path='/Soluciones' element={<Soluciones />} />
+          <Route path='/Privacidad' element={<Privacidad />} />
         </Route>
       </Routes>
     </BrowserRouter>

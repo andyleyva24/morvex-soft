@@ -3,10 +3,12 @@ import { useLocation } from 'react-router-dom';
 
 // Cada sección y tarjeta aparece suavemente al entrar en pantalla.
 export const useReveal = () => {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
 
   useEffect(() => {
-    window.scrollTo({ top: 0, behavior: 'instant' });
+    const target = hash && document.querySelector(hash);
+    if (target) target.scrollIntoView();
+    else window.scrollTo({ top: 0, behavior: 'instant' });
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     const observer = new IntersectionObserver((entries) => {
@@ -22,5 +24,5 @@ export const useReveal = () => {
 
     document.querySelectorAll('main section > div, main article').forEach((el) => observer.observe(el));
     return () => observer.disconnect();
-  }, [pathname]);
+  }, [pathname, hash]);
 };

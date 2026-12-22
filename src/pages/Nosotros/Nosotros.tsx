@@ -11,6 +11,7 @@ import {
   Code2
 } from 'lucide-react';
 
+import { LaptopArt, PrinterArt, ShieldArt } from '../../components/Art/Art';
 import styles from './Nosostros.module.css';
 
 const pillars = [
@@ -86,11 +87,12 @@ export const Nosotros = () => {
           </a>
         </div>
 
-        <div className={styles.heroDecoration}>
-          <span>M</span>
-          <div />
-          <div />
-          <div />
+        <div className={styles.heroVisual} aria-hidden="false">
+          <div className={styles.orbOne} />
+          <div className={styles.orbTwo} />
+          <div className={`${styles.glass} ${styles.glassMain}`}><LaptopArt /></div>
+          <div className={`${styles.glass} ${styles.glassTop}`}><ShieldArt /></div>
+          <div className={`${styles.glass} ${styles.glassBottom}`}><PrinterArt /></div>
         </div>
       </section>
 
@@ -109,6 +111,7 @@ export const Nosotros = () => {
                 </strong>
                 <div className={styles.identityLine} />
                 <small>TECNOLOGÍA PARA EMPRESAS</small>
+                <div className={styles.identityArt}><ShieldArt /></div>
               </div>
               <div className={styles.identityAccent} />
             </div>

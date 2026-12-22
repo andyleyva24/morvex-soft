@@ -251,3 +251,10 @@
     margin: 40px 0;
   }
 }
+
+.top { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+.top .heading { margin-bottom: 55px; }
+.art { width: 300px; flex-shrink: 0; margin-bottom: 40px; background: #fff; border-radius: var(--radius-lg); box-shadow: 0 20px 45px rgba(128,0,64,.15); }
+.contactItem { transition: transform .25s; }
+.contactItem:hover { transform: translateX(8px); }
+@media (max-width: 900px) { .art { display: none; } }

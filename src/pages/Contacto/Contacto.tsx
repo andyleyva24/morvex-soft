@@ -8,6 +8,7 @@ import {
   Send
 } from 'lucide-react';
 
+import { MailArt } from '../../components/Art/Art';
 import styles from './Contacto.module.css';
 
 export const Contact = () => {
@@ -18,6 +19,7 @@ export const Contact = () => {
       <div className={styles.container}>
 
         {/* Header */}
+        <div className={styles.top}>
         <div className={styles.heading}>
           <span className={styles.eyebrow}>
             HABLEMOS DE TU PROYECTO
@@ -32,6 +34,9 @@ export const Contact = () => {
             Cuéntanos qué necesita tu empresa. Nuestro equipo
             te ayudará a encontrar la solución tecnológica adecuada.
           </p>
+        </div>
+
+        <div className={styles.art}><MailArt /></div>
         </div>
 
         {/* Content */}
