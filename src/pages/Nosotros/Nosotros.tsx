@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 
 import { LaptopArt, PrinterArt, ShieldArt } from '../../components/Art/Art';
+import { heroPhotoStyle } from '../../utils/photos';
 import styles from './Nosostros.module.css';
 
 const pillars = [
@@ -64,7 +65,10 @@ export const Nosotros = () => {
     <div className={styles.about}>
 
       {/* Institutional Hero */}
-      <section className={styles.hero}>
+      <section
+        className={`${styles.hero} ${heroPhotoStyle('nosotros') ? styles.hasPhoto : ''}`}
+        style={heroPhotoStyle('nosotros')}
+      >
         <div className={styles.container}>
           <span className={styles.eyebrow}>
             CONOCE MORVEX SOFT

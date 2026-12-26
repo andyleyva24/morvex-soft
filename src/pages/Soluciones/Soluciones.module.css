@@ -456,3 +456,12 @@
 
 .hero { background: #4d0026 url('../../assets/wallpapers/soluciones.webp') center / cover no-repeat; }
 .cta { background: #5a002d url('../../assets/wallpapers/banner.webp') center / cover no-repeat; }
+
+/* Foto de portada */
+.hero.hasPhoto {
+  background:
+    linear-gradient(90deg, rgba(50,0,25,.93) 0%, rgba(128,0,64,.78) 45%, rgba(128,0,64,.2) 100%),
+    var(--photo) center / cover no-repeat;
+}
+.hasPhoto .heroVisual { display: none; }
+@media (max-width: 900px) { .hero.hasPhoto { background: linear-gradient(rgba(50,0,25,.85), rgba(128,0,64,.78)), var(--photo) center / cover no-repeat; } }

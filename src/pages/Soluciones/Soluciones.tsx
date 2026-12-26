@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 
 import { CodeArt, LaptopArt, PrinterArt } from '../../components/Art/Art';
+import { heroPhotoStyle } from '../../utils/photos';
 import styles from './Soluciones.module.css';
 
 const services = [
@@ -95,7 +96,10 @@ export const Soluciones = () => {
     <div className={styles.services}>
 
       {/* HERO */}
-      <section className={styles.hero}>
+      <section
+        className={`${styles.hero} ${heroPhotoStyle('soluciones') ? styles.hasPhoto : ''}`}
+        style={heroPhotoStyle('soluciones')}
+      >
         <div className={styles.container}>
           <span className={styles.eyebrow}>
             NUESTRAS SOLUCIONES

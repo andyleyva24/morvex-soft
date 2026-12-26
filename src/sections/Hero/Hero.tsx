@@ -4,9 +4,15 @@ import styles from './Hero.module.css';
 import { Link } from 'react-router-dom';
 import { CodeArt, LaptopArt, PrinterArt } from '../../components/Art/Art';
 
+import { heroPhotoStyle } from '../../utils/photos';
+
 export const Hero = () => {
   return (
-    <section id="inicio" className={styles.hero}>
+    <section
+      id="inicio"
+      className={`${styles.hero} ${heroPhotoStyle('inicio') ? styles.hasPhoto : ''}`}
+      style={heroPhotoStyle('inicio')}
+    >
       <div className={styles.container}>
 
         <div className={styles.content}>

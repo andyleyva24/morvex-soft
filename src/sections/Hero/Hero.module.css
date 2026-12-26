@@ -270,3 +270,12 @@
 .trust { color: rgba(255,255,255,.8); }
 .trust svg { color: #F1BBD3; }
 .blob { background: linear-gradient(135deg, rgba(255,255,255,.22), rgba(241,187,211,.06)); border: 1px solid rgba(255,255,255,.25); }
+
+/* Foto de portada */
+.hero.hasPhoto {
+  background:
+    linear-gradient(90deg, rgba(50,0,25,.93) 0%, rgba(128,0,64,.78) 45%, rgba(128,0,64,.2) 100%),
+    var(--photo) center / cover no-repeat;
+}
+.hasPhoto .visual { display: none; }
+@media (max-width: 900px) { .hero.hasPhoto { background: linear-gradient(rgba(50,0,25,.85), rgba(128,0,64,.78)), var(--photo) center / cover no-repeat; } }
