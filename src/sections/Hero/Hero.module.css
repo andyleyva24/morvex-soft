@@ -256,3 +256,17 @@
 .floatBottom { bottom: -20px; left: 0; animation-delay: -2.5s; }
 @keyframes float { 50% { transform: translateY(-16px) } }
 @keyframes morph { to { border-radius: 60% 40% 42% 58% / 55% 58% 42% 45%; transform: rotate(12deg) } }
+
+/* Wallpaper */
+.hero { background: #5a002d url('../../assets/wallpapers/inicio.webp') center / cover no-repeat; }
+.eyebrow { color: #F1BBD3; }
+.dot { background: #F1BBD3; }
+.title { color: #fff; }
+.title span { color: #F1BBD3; }
+.description { color: rgba(255,255,255,.85); }
+.primaryButton { background: #fff; color: var(--color-primary); }
+.primaryButton:hover { background: #fbe0ec; }
+.secondaryButton { color: #fff; border: 1px solid rgba(255,255,255,.45); border-radius: var(--radius-sm); }
+.trust { color: rgba(255,255,255,.8); }
+.trust svg { color: #F1BBD3; }
+.blob { background: linear-gradient(135deg, rgba(255,255,255,.22), rgba(241,187,211,.06)); border: 1px solid rgba(255,255,255,.25); }

@@ -503,3 +503,6 @@
   .hero { flex-direction: column; align-items: flex-start; gap: 50px; }
   .heroVisual { position: relative; right: auto; top: auto; translate: none; width: min(86vw, 380px); margin: 0 auto; }
 }
+
+.hero { background: #4d0026 url('../../assets/wallpapers/nosotros.webp') center / cover no-repeat; }
+.cta { background: #5a002d url('../../assets/wallpapers/banner.webp') center / cover no-repeat; }

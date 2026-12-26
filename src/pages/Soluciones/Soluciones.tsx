@@ -9,8 +9,7 @@ import {
   CheckCircle2,
   Settings2,
   Headset,
-  TrendingUp,
-  Building2
+  TrendingUp
 } from 'lucide-react';
 
 import { CodeArt, LaptopArt, PrinterArt } from '../../components/Art/Art';
@@ -124,8 +123,12 @@ export const Soluciones = () => {
             </Link>
           </div>
 
-          <div className={styles.heroDecoration}>
-            <Building2 size={190} strokeWidth={0.7} />
+          <div className={styles.heroVisual}>
+            <div className={styles.orbOne} />
+            <div className={styles.orbTwo} />
+            <div className={`${styles.glass} ${styles.glassMain}`}><PrinterArt /></div>
+            <div className={`${styles.glass} ${styles.glassTop}`}><LaptopArt /></div>
+            <div className={`${styles.glass} ${styles.glassBottom}`}><CodeArt /></div>
           </div>
         </div>
       </section>
